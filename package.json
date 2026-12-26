@@ -1,13 +1,14 @@
 {
   "name": "iftikharyarkhan.com",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:iftikharyarkhan.com": "node dist/iftikharyarkhan.com/server/server.mjs"
+    "preview": "node scripts/preview.mjs",
+    "serve:ssr:iftikharyarkhan.com": "npm run preview"
   },
   "prettier": {
     "printWidth": 100,
