@@ -1,0 +1,30 @@
+IYK Labs developed Ghost Shift. This Privacy Policy explains how information is handled when you use the game.
+Information We Collect
+Ghost Shift currently stores gameplay progress and preferences on your device, including completed levels, sound settings and haptic preferences.
+
+The game does not currently require an account or collect personal information such as your name, email address, phone number or precise location during gameplay.
+Advertising
+Ghost Shift may introduce advertisements in a future update.
+
+If advertising is introduced, advertising partners may collect information such as device identifiers, IP addresses, app interactions and advertising performance data to deliver and measure advertisements.
+
+We will update this Privacy Policy before introducing advertising and identify the relevant advertising partners and their data practices.
+How Information Is Used
+Local gameplay information is used to
+- Save and restore game progress.
+- Remember your preferences.
+- Provide a consistent gameplay experience.
+Information Sharing
+IYK Labs does not currently share your locally saved gameplay progress with advertisers. Google Play and Android may independently process information according to their own privacy policies.
+Data Retention and Deletion
+Gameplay progress and preferences remain on your device until you clear the app’s data or uninstall the app. Device backup settings may affect whether this information can be restored.
+
+You can delete local game data through your Android device’s app settings.
+Children's Privacy
+Ghost Shift does not currently request personal information from children. If we introduce features that process personal information, we will update this policy and apply applicable requirements.
+Changes to This Policy
+We may update this Privacy Policy as Ghost Shift evolves. Updates will be published on this page with a revised effective date.
+Contact Us
+For privacy questions, contact IYK Labs.
+
+Email [Your contact email]
